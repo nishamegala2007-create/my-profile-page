@@ -1,0 +1,24 @@
+
+body {
+    background-color: #fff4e6;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+}
+
+.profile {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 0 4px 12px #d8c8b8;
+}
+
+h1 {
+    color: #8b5e3c;
+}
+
+h2 {
+    color: #c17b45;
+}
